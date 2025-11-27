@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Starter HTML</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1>Starter HTML Template</h1>
+        <p class="tagline">Minimal, accessible, and responsive starting point</p>
+      </div>
+    </header>
+
+    <nav class="site-nav" aria-label="Primary">
+      <div class="container">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="container" id="main">
+      <section id="about">
+        <h2>Welcome</h2>
+        <p>This is a small starter template to begin a project quickly. It includes a stylesheet and a small JavaScript harness.</p>
+        <button id="toggleTheme" aria-pressed="false">Toggle theme</button>
+      </section>
+
+      <section>
+        <h2>Contact form</h2>
+        <form id="contact" aria-label="Contact form">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>© <span id="year"></span> — Starter HTML</small>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

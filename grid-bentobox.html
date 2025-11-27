@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Grid - Simple Template</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="root">
+        <header>
+            <nav><div>logo</div> <button id="toggleTheme" aria-pressed="false">Toggle theme</button><!-- navigation --></nav>
+        </header>
+
+        <main>
+            <div class="grid">
+                <div class="col-span-2 uppercase"><h5>label</h5></div>
+                <div class="uppercase label"><h5>label</h5></div>
+                <div class="col-span-2 row-span-2">
+                    <h4 class="uppercase">section</h4>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia, nulla ut tincidunt faucibus, urna lorem vehicula nunc, a cursus mauris orci et sapien. Integer quis neque vitae justo pulvinar bibendum. Sed euismod, urna eu facilisis fermentum, justo sapien pulvinar nibh, non faucibus odio nisi at augue.</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia, nulla ut tincidunt faucibus, urna lorem vehicula nunc, a cursus mauris orci et sapien. Integer quis neque vitae justo pulvinar bibendum. Sed euismod, urna eu facilisis fermentum, justo sapien pulvinar nibh, non faucibus odio nisi at augue.</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia, nulla ut tincidunt faucibus, urna lorem vehicula nunc, a cursus mauris orci et sapien. Integer quis neque vitae justo pulvinar bibendum. Sed euismod, urna eu facilisis fermentum, justo sapien pulvinar nibh, non faucibus odio nisi at augue.</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia, nulla ut tincidunt faucibus, urna lorem vehicula nunc, a cursus mauris orci et sapien. Integer quis neque vitae justo pulvinar bibendum. Sed euismod, urna eu facilisis fermentum, justo sapien pulvinar nibh, non faucibus odio nisi at augue.</p>
+                </div>
+                <div><h4 class="uppercase">section</h4></div>
+                <div><h4 class="uppercase">section</h4></div>
+                <div><h4 class="uppercase">section</h4></div>
+                <div><h4 class="uppercase">section</h4><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia, nulla ut tincidunt faucibus, urna lorem vehicula nunc, a cursus mauris orci et sapien. Integer quis neque vitae justo pulvinar bibendum. Sed euismod, urna eu facilisis fermentum, justo sapien pulvinar nibh, non faucibus odio nisi at augue.</p></div>
+                <div><h4 class="uppercase">section</h4></div>
+                <div><h4 class="uppercase">section</h4><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia, nulla ut tincidunt faucibus, urna lorem vehicula nunc, a cursus mauris orci et sapien. Integer quis neque vitae justo pulvinar bibendum. Sed euismod, urna eu facilisis fermentum, justo sapien pulvinar nibh, non faucibus odio nisi at augue.</p></div>
+                <div class="col-span-2 row-span-2"><h4 class="uppercase">section</h4></div>
+                <div><h4 class="uppercase">section</h4></div>
+            </div>
+        </main>
+
+        <footer><div class="uppercase">footer</div></footer>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
