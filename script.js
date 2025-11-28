@@ -17,15 +17,25 @@
     });
   }
 
-  const form = document.getElementById('contact');
-  if(form){
-    form.addEventListener('submit', (e)=>{
-      e.preventDefault();
-      const data = new FormData(form);
-      // In a real app, send `data` via fetch to your API
-      console.log('Form submitted', Object.fromEntries(data.entries()));
-      alert('Thanks! Form data printed to console.');
-      form.reset();
-    });
+  // Initialize Lenis smooth scroll for main window
+  // direction can be: 'vertical', 'horizontal', or 'both'
+  // gestureDirection can be: 'vertical', 'horizontal', or 'both'
+  const lenis = new Lenis({
+    duration: 1.2,
+    easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+    direction: 'both', // 'vertical', 'horizontal', or 'both'
+    gestureDirection: 'both', // 'vertical', 'horizontal', or 'both'
+    smooth: true,
+    mouseMultiplier: 1,
+    smoothTouch: false,
+    touchMultiplier: 2,
+    infinite: false,
+  });
+
+  function raf(time) {
+    lenis.raf(time);
+    requestAnimationFrame(raf);
   }
+
+  requestAnimationFrame(raf);
 })();
