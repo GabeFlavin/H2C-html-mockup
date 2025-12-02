@@ -1,0 +1,17 @@
+{
+  "name": "h2c-mockup",
+  "version": "1.0.0",
+  "description": "JA | Here 2 Career - Index Mockup",
+  "main": "index.html",
+  "scripts": {
+    "start": "browser-sync start --config bs-config.js",
+    "dev": "browser-sync start --config bs-config.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "browser-sync": "^2.29.3"
+  }
+}
+
